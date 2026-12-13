@@ -9,6 +9,7 @@ import dev.xylonity.nomendubium.common.entity.variant.ChimeraBackVariant;
 import dev.xylonity.nomendubium.common.entity.variant.ChimeraBodyVariant;
 import dev.xylonity.nomendubium.common.entity.variant.ChimeraHeadVariant;
 import dev.xylonity.nomendubium.common.entity.variant.ChimeraPaletteVariant;
+import dev.xylonity.nomendubium.common.entity.variant.ChimeraPartVariant;
 import dev.xylonity.nomendubium.common.entity.variant.ChimeraTailVariant;
 import dev.xylonity.nomendubium.common.entity.skeleton.SkeletonPartType;
 import dev.xylonity.nomendubium.config.NomenDubiumConfig;
@@ -1125,6 +1126,27 @@ public final class ChimeraEntity extends TamableAnimal implements PlayerRideable
     @Override
     protected SoundEvent getDeathSound() {
         return NomenDubiumSounds.CHIMERA_DEATH.get();
+    }
+
+    @Override
+    protected void dropCustomDeathLoot(@NonNull ServerLevel level, @NonNull DamageSource source, boolean recentlyHit) {
+        super.dropCustomDeathLoot(level, source, recentlyHit);
+
+        // Returns the fossils the chimera was revived from
+        this.dropFossil(this.getBodyVariant());
+        this.dropFossil(this.getHeadVariant());
+        this.dropFossil(this.getTailVariant());
+        if (this.getBackVariant() != ChimeraBackVariant.NONE) {
+            this.dropFossil(this.getBackVariant());
+        }
+
+    }
+
+    private void dropFossil(ChimeraPartVariant variant) {
+        if (this.getRandom().nextFloat() < NomenDubiumConfig.CHIMERA_FOSSIL_DROP_CHANCE) {
+            this.spawnAtLocation(NomenDubiumItems.FOSSIL.get().createStack(variant.fossilPart()));
+        }
+
     }
 
     @Override

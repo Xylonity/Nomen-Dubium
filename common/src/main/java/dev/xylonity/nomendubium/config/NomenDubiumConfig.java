@@ -102,6 +102,14 @@ public final class NomenDubiumConfig {
 
     @ConfigEntry(
         category = "Chimera",
+        comment = "Chance for each fossil a Chimera was revived from to drop when it dies.",
+        min = 0.0,
+        max = 1.0
+    )
+    public static float CHIMERA_FOSSIL_DROP_CHANCE = 1.0F;
+
+    @ConfigEntry(
+        category = "Chimera",
         comment = "Armor of a Hulking Chimera.",
         min = 0.0,
         max = 30.0

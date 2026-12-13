@@ -1,3 +1,7 @@
+# 1.1.0
+- Chimeras now drop the fossils they were revived from when they die
+- Added a config option for the chance of each fossil to drop
+
 # 1.0.8
 - Added a config option for the amount of uses of the Regenerating Chop
 - Fixed a crash on Fabric when getting close to a Tree of Life
