@@ -109,18 +109,18 @@ tasks.register('publishCurseForge', TaskPublishCurseForge) {
     mainFile.changelog = changelogSection
 }
 
-//modrinth {
-//    token = System.getenv("MODRINTH_TOKEN")
-//    projectId = "clockwork_mod"
-//
-//    versionName = "[FABRIC] Clockwork " + project.property('version').toString() + "-" + minecraft_version
-//
-//    loaders = ["fabric"]
-//    gameVersions = ["1.20", "1.20.1"]
-//
-//    uploadFile = remapJar
-//    versionNumber = project.property('version').toString()
-//    versionType = "release"
-//
-//    changelog = changelogSection
-//}
+modrinth {
+    token = System.getenv("MODRINTH_TOKEN")
+    projectId = "nomen-dubium"
+
+    versionName = "[FABRIC] Nomen Dubium " + project.property('version').toString() + "-" + minecraft_version
+
+    loaders = ["fabric"]
+    gameVersions = ["1.20", "1.20.1"]
+
+    uploadFile = remapJar
+    versionNumber = project.property('version').toString()
+    versionType = "release"
+
+    changelog = changelogSection
+}
