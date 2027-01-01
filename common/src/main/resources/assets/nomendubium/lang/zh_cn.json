@@ -67,7 +67,7 @@
   "item.nomendubium.primitive_arrow": "原始之箭",
   "item.nomendubium.primitive_arrow.tooltip": "粗糙的箭，命中带护甲的目标时会碎裂",
   "item.nomendubium.prehistoric_maw": "史前巨口",
-  "item.nomendubium.prehistoric_maw.tooltip.1": "● 按住使用键，然后松开将其投出，它会变成回旋镖",
+  "item.nomendubium.prehistoric_maw.tooltip.1": "● 按住使用键，然后松开将其投出，它会像回旋镖一样最终飞回到你手里",
   "item.nomendubium.prehistoric_maw.tooltip.2": "● 击杀可提高其伤害，而投掷它以及时间流逝会缓慢降低伤害加成",
   "item.nomendubium.fossilised_maw": "化石巨口",
   "item.nomendubium.fossilised_maw.tooltip.1": "● 按住使用键，松开后投出，可穿透多个目标",
